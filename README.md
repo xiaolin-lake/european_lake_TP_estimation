@@ -2,7 +2,7 @@ Total phosphorus estimation at monitored European lake stations
 
 Code and processed data accompanying:
 
-**Beyond Water Color Alone: Multisource Estimation of Epilimnion Total Phosphorus across Monitored European Lakes**
+**Beyond Water Color: Multisource Estimation of Epilimnion Total Phosphorus across Monitored European Lakes**
 
 ## Overview
 
